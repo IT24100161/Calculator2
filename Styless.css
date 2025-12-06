@@ -1,9 +1,22 @@
+body {
+    background-image: url('https://www.theexperiencegolf.com/-/media/blog/2025/february/lords-in-the-spotlight/1440x600---lords-in-the-spotlight-min.png?h=600&w=1440&hash=FCFCFB9DF8B1EB6D4837243D1E005B73&usecustomfunctions=1&centercrop=1');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
 .Calculator2 {
-    background-color: brown;
+  background-color: ;
+    backdrop-filter: blur(10px);
     padding: 20px;
     border-radius: 20px;
     width: 500px;
-    margin: 20px auto;
+    margin: 50px auto;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
 .display input {
@@ -31,9 +44,9 @@ button {
     border-radius: 5px;
     cursor: pointer;
    background-color: #A0522D;
- color: #000;;
+color: black;;
 }
 
 button:hover {
-background-color: crimson;
+background-color: antiquewhite;
 }
